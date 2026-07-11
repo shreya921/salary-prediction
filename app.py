@@ -14,7 +14,7 @@ def home():
 
     if request.method == "POST":
 
-        x = float(request.form["experience"])
+        x = float(request.form["size"])
 
         features = np.array([[x]])
 
